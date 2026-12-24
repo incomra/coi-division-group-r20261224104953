@@ -1,0 +1,14 @@
+{
+  "divisionEvidence": {
+    "repository": "incomra/coi-division-r20261224104953",
+    "sourceId": "incomra/coi-division-source-r20261224104953"
+  },
+  "exportSource": "division",
+  "group": {
+    "name": "Division acceptance r20261224104953",
+    "slug": "division-acceptance-r20261224104953"
+  },
+  "namespace": "https://example.org/division-acceptance-r20261224104953#",
+  "ownerTeam": "incomra/coi-acceptance-owners",
+  "signOffReference": "Division acceptance run r20261224104953 (synthetic content)"
+}
