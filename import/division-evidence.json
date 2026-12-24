@@ -1,0 +1,31 @@
+{
+  "facts": {
+    "F1": {
+      "nodes": [
+        {
+          "iri": "https://example.org/payments-api#api",
+          "kind": "https://ontology-kit.dev/schema#component"
+        },
+        {
+          "iri": "https://example.org/payments-api#ledger-db",
+          "kind": "https://ontology-kit.dev/schema#dependency"
+        }
+      ],
+      "records": [
+        "https://example.org/payments-api#assertion-1"
+      ]
+    },
+    "F2": {
+      "nodes": [
+        {
+          "iri": "https://example.org/payments-api#adr-1",
+          "kind": "https://ontology-kit.dev/schema#decision"
+        }
+      ],
+      "records": [
+        "https://example.org/payments-api#adr-1"
+      ]
+    }
+  },
+  "schemaVersion": 1
+}
