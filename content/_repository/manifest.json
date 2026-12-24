@@ -1,36 +1,5 @@
 {
-  "changes": [
-    {
-      "cause": "corrected",
-      "change": "superseded",
-      "from": null,
-      "id": "F1",
-      "kind": "fact",
-      "reason": "The ledger is a cache, not a dependency.",
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": "path-left",
-      "change": "superseded",
-      "from": null,
-      "id": "F2",
-      "kind": "fact",
-      "reason": "The owner team excluded docs/adr/0001-use-postgres.md and gave no reason.",
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "system",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    }
-  ],
+  "changes": [],
   "disagreements": [],
   "evidenceNotFound": [
     "reviewed-architecture",
@@ -60,7 +29,7 @@
       "lines": 8,
       "outcome": "excluded",
       "path": "docs/adr/0001-use-postgres.md",
-      "reason": "No reason given.",
+      "reason": "Never adopted.",
       "renamedFrom": null
     }
   ],
