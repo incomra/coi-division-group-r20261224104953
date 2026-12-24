@@ -14,7 +14,7 @@
       "ask": "@james-mitchell-ba",
       "decidedOn": "2026-12-24",
       "path": "docs/adr/0001-use-postgres.md",
-      "reason": null
+      "reason": "Never adopted."
     }
   ],
   "readersApproval": null,
