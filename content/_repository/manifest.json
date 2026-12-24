@@ -1,0 +1,199 @@
+{
+  "changes": [
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "F1",
+      "kind": "fact",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "F2",
+      "kind": "fact",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "identity",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "storage",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "messaging",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "scheduling",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "integration",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "mobile",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "access",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "scaling",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "availability",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "backup",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "security",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    },
+    {
+      "cause": null,
+      "change": "added",
+      "from": null,
+      "id": "domain",
+      "kind": "gap",
+      "reason": null,
+      "replacements": [],
+      "to": null
+    }
+  ],
+  "disagreements": [],
+  "evidenceNotFound": [
+    "code"
+  ],
+  "nextFact": 3,
+  "ontology": null,
+  "paths": [
+    {
+      "contentId": "d371cc86562b8aa0c5262797b99fd5071da07e10",
+      "decisionStatus": null,
+      "encoding": null,
+      "evidenceKind": "declared-configuration",
+      "lastChanged": null,
+      "lines": 6,
+      "outcome": "exported",
+      "path": "compose.yml",
+      "reason": null,
+      "renamedFrom": null
+    },
+    {
+      "contentId": "3138fb3d037520ecd06c6df1569536e46b7441ad",
+      "decisionStatus": "accepted",
+      "encoding": null,
+      "evidenceKind": "reviewed-architecture",
+      "lastChanged": null,
+      "lines": 8,
+      "outcome": "exported",
+      "path": "docs/adr/0001-use-postgres.md",
+      "reason": null,
+      "renamedFrom": null
+    }
+  ],
+  "rules": [],
+  "schemaVersion": 1,
+  "searches": [],
+  "source": {
+    "commit": "93e9998fadb06b6255e84ad44b7c209e78d382bd",
+    "previousCommit": null,
+    "revision": "93e9998fadb06b6255e84ad44b7c209e78d382bd",
+    "url": "https://github.com/incomra/coi-division-source-r20261224104953"
+  },
+  "totals": {
+    "excluded": 0,
+    "exported": 2,
+    "failed": 0,
+    "matched": 2,
+    "unmatched": 0,
+    "unsupported": 0,
+    "unused": 0
+  },
+  "unmatched": [],
+  "versions": {
+    "scanner": 1,
+    "topics": 1
+  }
+}
