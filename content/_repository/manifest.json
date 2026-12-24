@@ -1,22 +1,22 @@
 {
   "changes": [
     {
-      "cause": null,
-      "change": "added",
+      "cause": "corrected",
+      "change": "superseded",
       "from": null,
       "id": "F1",
       "kind": "fact",
-      "reason": null,
+      "reason": "The ledger is a cache, not a dependency.",
       "replacements": [],
       "to": null
     },
     {
-      "cause": null,
-      "change": "added",
+      "cause": "path-left",
+      "change": "superseded",
       "from": null,
       "id": "F2",
       "kind": "fact",
-      "reason": null,
+      "reason": "The owner team excluded docs/adr/0001-use-postgres.md and gave no reason.",
       "replacements": [],
       "to": null
     },
@@ -24,117 +24,7 @@
       "cause": null,
       "change": "added",
       "from": null,
-      "id": "identity",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "storage",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "messaging",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "scheduling",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "integration",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "mobile",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "access",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "scaling",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "availability",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "backup",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "security",
-      "kind": "gap",
-      "reason": null,
-      "replacements": [],
-      "to": null
-    },
-    {
-      "cause": null,
-      "change": "added",
-      "from": null,
-      "id": "domain",
+      "id": "system",
       "kind": "gap",
       "reason": null,
       "replacements": [],
@@ -143,6 +33,7 @@
   ],
   "disagreements": [],
   "evidenceNotFound": [
+    "reviewed-architecture",
     "code"
   ],
   "nextFact": 3,
@@ -155,21 +46,21 @@
       "evidenceKind": "declared-configuration",
       "lastChanged": null,
       "lines": 6,
-      "outcome": "exported",
+      "outcome": "unused",
       "path": "compose.yml",
-      "reason": null,
+      "reason": "Its only records give a fact that the owner team corrected.",
       "renamedFrom": null
     },
     {
       "contentId": "3138fb3d037520ecd06c6df1569536e46b7441ad",
-      "decisionStatus": "accepted",
+      "decisionStatus": null,
       "encoding": null,
-      "evidenceKind": "reviewed-architecture",
+      "evidenceKind": null,
       "lastChanged": null,
       "lines": 8,
-      "outcome": "exported",
+      "outcome": "excluded",
       "path": "docs/adr/0001-use-postgres.md",
-      "reason": null,
+      "reason": "No reason given.",
       "renamedFrom": null
     }
   ],
@@ -178,18 +69,18 @@
   "searches": [],
   "source": {
     "commit": "93e9998fadb06b6255e84ad44b7c209e78d382bd",
-    "previousCommit": null,
+    "previousCommit": "93e9998fadb06b6255e84ad44b7c209e78d382bd",
     "revision": "93e9998fadb06b6255e84ad44b7c209e78d382bd",
     "url": "https://github.com/incomra/coi-division-source-r20261224104953"
   },
   "totals": {
-    "excluded": 0,
-    "exported": 2,
+    "excluded": 1,
+    "exported": 0,
     "failed": 0,
     "matched": 2,
     "unmatched": 0,
     "unsupported": 0,
-    "unused": 0
+    "unused": 1
   },
   "unmatched": [],
   "versions": {

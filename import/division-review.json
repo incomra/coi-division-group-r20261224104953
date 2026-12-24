@@ -1,0 +1,22 @@
+{
+  "confirmations": [],
+  "corrections": [
+    {
+      "ask": "jamiemitchellconsultants",
+      "decidedOn": "2026-12-24",
+      "factId": "F1",
+      "key": "[\n  \"The repository declares that Payments API (component) depends on Ledger database (dependency).\",\n  [\n    [\n      \"compose.yml\",\n      2,\n      4\n    ]\n  ]\n]\n",
+      "reason": "The ledger is a cache, not a dependency."
+    }
+  ],
+  "exclusions": [
+    {
+      "ask": "@james-mitchell-ba",
+      "decidedOn": "2026-12-24",
+      "path": "docs/adr/0001-use-postgres.md",
+      "reason": null
+    }
+  ],
+  "readersApproval": null,
+  "schemaVersion": 2
+}
